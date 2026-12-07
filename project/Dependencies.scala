@@ -62,7 +62,7 @@ object Dependencies {
   }
 
   object Pureconfig {
-    private val version = "0.17.11"
+    private val version = "0.17.12"
 
     val core = "com.github.pureconfig" %% "pureconfig-core" % version
     val pureconfig = "com.github.pureconfig" %% "pureconfig" % version
