@@ -27,7 +27,7 @@ object Dependencies {
   }
 
   object Jackson {
-    private val version = "2.23.0"
+    private val version = "2.23.1"
     val core = "com.fasterxml.jackson.core" % "jackson-core" % version
     val databind = "com.fasterxml.jackson.core" % "jackson-databind" % version
   }
